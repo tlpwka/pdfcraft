@@ -1,9 +1,8 @@
-
 name: Sync master from upstream
 
 on:
   schedule:
-    - cron: "23 */6 * * *" # Every 6 hours
+    - cron: "23 */6 * * *"   # every 6 hours
   workflow_dispatch:
 
 permissions:
@@ -12,7 +11,6 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout fork
         uses: actions/checkout@v4
